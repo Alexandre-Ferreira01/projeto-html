@@ -22,12 +22,6 @@ Uma Landing Page elegante e moderna desenvolvida para praticar conceitos avança
 
 ---
 
-## 📸 Demonstração
-
-
-> **Dica:** Aqui você pode inserir o link da sua página hospedada (Vercel ou GitHub Pages) para que as pessoas possam testar ao vivo!
-
----
 
 ## 🛠️ Como rodar o projeto
 
